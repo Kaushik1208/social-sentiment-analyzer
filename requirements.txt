@@ -1,0 +1,12 @@
+streamlit>=1.32.0
+scikit-learn>=1.4.0
+pandas>=2.0.0
+numpy>=1.26.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# YouTube API
+google-api-python-client>=2.100.0
+
+# Reddit (optional PRAW - we use public JSON by default)
+praw>=7.7.0

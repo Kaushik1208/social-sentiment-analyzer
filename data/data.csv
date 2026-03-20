@@ -1,0 +1,198 @@
+text,platform,label
+"This is hands down the best purchase I've made all year. Absolutely love it!",YouTube,positive
+"Just got back from the most amazing vacation ever. Life is good 😊",Instagram,positive
+"The customer support team went above and beyond to help me. So grateful!",Twitter/X,positive
+"Finally finished my thesis after 3 years. Couldn't have done it without my amazing supervisor!",LinkedIn,positive
+"This movie blew my mind. Best film I've seen in the last decade easily.",Reddit,positive
+"Got the job offer!! Dreams do come true if you work hard enough 🎉",LinkedIn,positive
+"The new update is fantastic. Everything runs smoother and the UI is gorgeous.",Twitter/X,positive
+"Best pizza I've ever had in my life. That place is a hidden gem!",Instagram,positive
+"My dog just learned a new trick and I could not be more proud right now.",Twitter/X,positive
+"Shoutout to this incredible community for always being so supportive and kind.",Reddit,positive
+"Just hit 10k followers! Thank you all so much for believing in me 🙏",Instagram,positive
+"This book changed the way I see the world. Everyone needs to read it.",Reddit,positive
+"Had the most productive day at work. New team is absolutely killing it.",LinkedIn,positive
+"The concert was magical. One of those nights you never forget for the rest of your life.",Twitter/X,positive
+"New personal record at the gym today! Six months of hard work paying off 💪",Instagram,positive
+"I cannot recommend this restaurant enough. Every single dish was perfect.",Reddit,positive
+"Just adopted a rescue dog and I am already obsessed with her 🐶❤️",Instagram,positive
+"The professor actually stayed back two hours to help us understand the topic. Legends exist.",Twitter/X,positive
+"Landed my dream internship at a top company. So excited to start this journey!",LinkedIn,positive
+"This coffee shop has the most cozy atmosphere. Been coming here every morning.",Instagram,positive
+"Incredible game last night! The team played out of their minds. So proud!",Twitter/X,positive
+"After months of job hunting, I finally got an offer. Never giving up pays off.",LinkedIn,positive
+"The weather today is absolutely perfect. Spring mornings hit differently.",Twitter/X,positive
+"My order arrived a day early and the packaging was immaculate. 10 out of 10.",Reddit,positive
+"Just finished a 5k run for the first time ever. I actually cried at the finish line.",Instagram,positive
+"The new season completely exceeded my expectations. Each episode better than the last.",Reddit,positive
+"Grateful for a family that shows up no matter what. Blessed beyond words.",Instagram,positive
+"This tutorial explained everything so clearly. Finally understand how it works!",YouTube,positive
+"Our team just closed the biggest deal in company history. Proud of everyone involved.",LinkedIn,positive
+"The kindness of strangers never fails to restore my faith in humanity.",Twitter/X,positive
+"Got a surprise bonus at work today. The company really does appreciate its people.",LinkedIn,positive
+"This framework is a game changer. Deployment time went from hours to minutes.",Reddit,positive
+"Best customer experience I have ever had. They refunded me instantly no questions asked.",Twitter/X,positive
+"The keynote was inspiring. Left that room ready to take on the world.",LinkedIn,positive
+"Woke up to sunshine and a promotion email. Today is already a 10 out of 10.",Twitter/X,positive
+"This library is exactly what I needed. Clean API, great docs, zero headaches.",Reddit,positive
+"Road trip with the best people. These are the moments that matter most.",Instagram,positive
+"A small act of kindness from a coworker completely turned my week around.",LinkedIn,positive
+"The sunset tonight was unreal. No filter needed 🌅",Instagram,positive
+"Just got my exam results back. All distinctions. Hard work really does pay off.",Twitter/X,positive
+"Absolutely terrible experience from start to finish. Will never use this service again.",Twitter/X,negative
+"They lost my package and then had the nerve to tell me it was my fault. Disgusting.",Reddit,negative
+"Waited 45 minutes for food that was cold and wrong. Complete waste of money.",Twitter/X,negative
+"The customer service rep was rude and dismissive. No empathy whatsoever.",Reddit,negative
+"This product broke after two days of light use. Absolute garbage quality.",Twitter/X,negative
+"Three hours on hold and still no solution. This company does not care about customers.",Reddit,negative
+"App crashes every single time I try to check out. Lost my cart again. Useless.",Twitter/X,negative
+"Management has no idea what they are doing. Morale is at an all time low.",LinkedIn,negative
+"Ordered two weeks ago and still nothing. No updates, no replies to emails. Furious.",Reddit,negative
+"The movie was painfully boring. Left after an hour and still feel like I wasted my time.",Reddit,negative
+"Got charged twice and now they are ignoring my refund request. Absolutely outrageous.",Twitter/X,negative
+"The new update ruined everything that was good about this app. Downgrading immediately.",Reddit,negative
+"This is the worst hotel I have ever stayed in. Dirty rooms, rude staff, broken AC.",Twitter/X,negative
+"They canceled my flight with zero notice and offered no compensation whatsoever.",Twitter/X,negative
+"Product looks nothing like the photos. Cheap, flimsy and a complete scam.",Reddit,negative
+"The instructor was condescending and completely unprepared. Waste of tuition money.",Reddit,negative
+"Horrible experience at the restaurant. Undercooked food and attitude from the waiter.",Twitter/X,negative
+"This laptop overheats constantly and the battery lasts less than two hours. Regret buying.",Reddit,negative
+"Broken on arrival and the return process is a nightmare. Never shopping here again.",Twitter/X,negative
+"Toxic work environment. Leadership gaslights employees and ignores real problems.",LinkedIn,negative
+"The show started strong but the finale was one of the worst endings I have ever seen.",Reddit,negative
+"Lost all my data after the update and support just told me to reinstall. Unbelievable.",Twitter/X,negative
+"The gym equipment is broken and management keeps promising to fix it but never does.",Reddit,negative
+"Paid for premium and still getting ads. Contacted support three times. Zero help.",Twitter/X,negative
+"Rude driver, wrong route, charged extra and then argued when I raised it. Never again.",Twitter/X,negative
+"The food at this festival was overpriced and barely edible. So disappointed.",Instagram,negative
+"Team lead takes credit for everyone's work and throws people under the bus. Toxic.",LinkedIn,negative
+"My subscription was auto renewed without any warning email. Money just vanished.",Reddit,negative
+"Spent hours setting this up only to find out the core feature requires an extra payment.",Reddit,negative
+"The concert was oversold and we could not see the stage at all. Worst night out.",Twitter/X,negative
+"Service has gone completely downhill since they changed ownership. Such a shame.",Reddit,negative
+"Support kept closing my ticket without actually solving the issue. Completely useless.",Twitter/X,negative
+"This router drops connection every twenty minutes. Spent more time rebooting than browsing.",Reddit,negative
+"They raised prices by 40 percent but the quality has actually gotten worse. Unacceptable.",Twitter/X,negative
+"Got scammed by a fake seller on this platform and customer service did absolutely nothing.",Reddit,negative
+"The speaker barely showed up for the workshop and then left after thirty minutes. Disgraceful.",LinkedIn,negative
+"The game is full of pay to win mechanics and the devs only care about monetization.",Reddit,negative
+"Delivery driver left my package in the rain. Everything inside was ruined.",Twitter/X,negative
+"This vacuum stopped working after three uses. The brand is a complete joke.",Reddit,negative
+"The so called upgrade made the software slower and removed features people actually used.",Twitter/X,negative
+"Got rejected from my dream university today. Feeling really low right now.",Twitter/X,negative
+"The weather today is pretty average. Not great, not terrible, just kind of there.",Twitter/X,neutral
+"Finished the book. It was okay. Some interesting parts but nothing that stood out.",Reddit,neutral
+"The update added a few new features. Haven't decided yet if I prefer it over the old version.",Twitter/X,neutral
+"Had lunch at that new place downtown. Food was fine, nothing to write home about.",Instagram,neutral
+"Attended the webinar this afternoon. Covered familiar ground but had one or two useful points.",LinkedIn,neutral
+"The package arrived on time. Contents were as described. No complaints.",Reddit,neutral
+"Watched the documentary last night. Informative but a bit slow in the middle sections.",Reddit,neutral
+"The new office layout takes some getting used to. Will reserve judgment for now.",LinkedIn,neutral
+"Traffic was heavy this morning. Left earlier than usual so still made it on time.",Twitter/X,neutral
+"The phone does what it says it does. Battery is average, camera is decent enough.",Reddit,neutral
+"Tried the new menu item. It was edible. Probably not something I would order again.",Twitter/X,neutral
+"The course was straightforward. Covered the basics well without going into much depth.",LinkedIn,neutral
+"Received my order. Everything was there. Packaging was standard.",Reddit,neutral
+"The presentation went ahead as planned. Audience seemed engaged enough.",LinkedIn,neutral
+"Went for a walk this evening. Weather was mild. Quiet neighborhood.",Instagram,neutral
+"The software works as advertised. Installation was simple and it runs without issues.",Reddit,neutral
+"Read the report. It raises some valid points alongside a few I would push back on.",LinkedIn,neutral
+"The flight was on time and the seat was comfortable. In flight entertainment was limited.",Twitter/X,neutral
+"Attended the team meeting. Decisions were made. Follow up tasks assigned.",LinkedIn,neutral
+"The game is decent. Graphics are fine and gameplay is solid but nothing groundbreaking.",Reddit,neutral
+"New phone feels similar to the old one. A few small improvements here and there.",Twitter/X,neutral
+"The neighborhood is quiet enough. Commute to the center takes about twenty minutes.",Reddit,neutral
+"Finished the assignment. Submitted before the deadline. Waiting on feedback now.",LinkedIn,neutral
+"The app works fine for basic tasks. Does not do anything exceptional but gets the job done.",Reddit,neutral
+"Visited the museum yesterday. Some exhibits were interesting. Others felt a bit dated.",Instagram,neutral
+"The meeting ran long but covered everything on the agenda. Good enough outcome.",LinkedIn,neutral
+"Had coffee with an old colleague. Caught up on things. Same as always.",Twitter/X,neutral
+"The conference had some useful sessions and some that felt like filler. Mixed bag overall.",LinkedIn,neutral
+"Went to the cinema. Film was alright. Not something I would rush to see again.",Reddit,neutral
+"The workout was fine. Hit my targets for the day. Nothing exciting to report.",Instagram,neutral
+"Checked into the hotel. Room is clean and quiet. Location is convenient.",Twitter/X,neutral
+"The seminar covered the topic adequately. Could have used more practical examples.",LinkedIn,neutral
+"Read through the terms and conditions. Standard stuff. Nothing unexpected.",Reddit,neutral
+"The bus arrived on schedule. Seats were available. Journey was uneventful.",Twitter/X,neutral
+"Tried the new recipe. Turned out edible. Would tweak a couple of things next time.",Instagram,neutral
+"The software update installed without issues. Interface looks slightly different now.",Reddit,neutral
+"Spent the afternoon doing admin tasks. Not exciting but necessary.",LinkedIn,neutral
+"The park was busy today. Found a bench and sat for a while. Relaxing enough.",Instagram,neutral
+"Reviewed the proposal. Has potential but needs more detail in a few sections.",LinkedIn,neutral
+"The TV arrived and powers on. Picture quality seems fine for the price point.",Reddit,neutral
+"Listened to the new album. A few good tracks. Rest was forgettable.",Twitter/X,neutral
+"The service was prompt. Staff were professional. Everything ran smoothly.",Reddit,neutral
+"Had a look at the new dashboard. Functional. Will explore the features over time.",LinkedIn,neutral
+"The training session covered the required material. Nothing beyond what was expected.",LinkedIn,neutral
+"The laptop does the job. A bit slow for heavy tasks but fine for everyday use.",Reddit,neutral
+"Checked the results. Performance was average across the board. Room to improve.",LinkedIn,neutral
+"The neighborhood cafe opened a new branch nearby. Similar menu. Same reliable quality.",Instagram,neutral
+"Went through the feedback. Some valid criticism, some I disagree with. Will consider it.",LinkedIn,neutral
+"The firmware update changed a few settings. Had to reconfigure some preferences.",Reddit,neutral
+"Took the highway instead of the usual route. Saved maybe ten minutes.",Twitter/X,neutral
+"The game has good days and bad days. Yesterday was somewhere in the middle.",Reddit,neutral
+"The subscription renews next month. Still on the fence about whether to keep it.",Twitter/X,neutral
+"The documentary covered the topic from multiple angles. Balanced if a little dry.",YouTube,neutral
+"Office is quiet this week with half the team traveling. Getting a lot done actually.",LinkedIn,neutral
+"The redesign looks cleaner but some features are harder to find now. Trade offs.",Twitter/X,neutral
+"This phone has amazing cameras but the battery is a dealbreaker. Love it and hate it.",Reddit,mixed
+"The restaurant has incredible ambiance but the food just does not live up to the setting.",Twitter/X,mixed
+"Great first episode but the show lost its way completely by the third season.",Reddit,mixed
+"The team has real talent but the management structure is holding everyone back.",LinkedIn,mixed
+"Loved the concept of the product but the execution left a lot to be desired.",Reddit,mixed
+"The new features are genuinely useful but the performance took a serious hit.",Twitter/X,mixed
+"Beautiful location for a hotel but the rooms are dated and the service is inconsistent.",Reddit,mixed
+"The price is fair but the quality control is all over the place. Hit or miss.",Reddit,mixed
+"Great community on this platform but the algorithm keeps burying good content.",Reddit,mixed
+"The course content is excellent but the platform keeps crashing and support is slow.",LinkedIn,mixed
+"Really enjoyed parts of the event but the organisation was a bit of a mess.",Twitter/X,mixed
+"The app has the right idea but too many bugs make it frustrating to use daily.",Reddit,mixed
+"Love the ambition behind this project but I think they overreached on a few fronts.",LinkedIn,mixed
+"The first half of the book is gripping but it drags badly toward the end.",Reddit,mixed
+"Strong opening set from the headliner but the sound quality at that venue was terrible.",Twitter/X,mixed
+"The salary is competitive but the work-life balance is honestly not sustainable.",LinkedIn,mixed
+"Good bones to this product but it clearly needed another few months in development.",Reddit,mixed
+"The service was friendly enough but the wait time was just too long to overlook.",Twitter/X,mixed
+"Great value on paper but hidden fees at checkout made it less of a bargain.",Reddit,mixed
+"The hardware is top notch but the software feels like an afterthought.",Reddit,mixed
+"Loved working with this team but the constant restructuring made it hard to get anything done.",LinkedIn,mixed
+"The view from the room was stunning but everything else about that hotel was disappointing.",Twitter/X,mixed
+"The framework is powerful once you understand it but the learning curve is brutal.",Reddit,mixed
+"Good premise, weak execution. The writers had something here but squandered it.",Reddit,mixed
+"The gym has great equipment but it is always overcrowded and the lockers are filthy.",Reddit,mixed
+"Customer service was helpful this time but my previous three experiences were awful.",Twitter/X,mixed
+"The UI redesign looks modern but they removed shortcuts that power users relied on.",Reddit,mixed
+"Strong academic program but the career support services are basically nonexistent.",LinkedIn,mixed
+"The food was genuinely delicious but the portion sizes were laughably small for the price.",Twitter/X,mixed
+"Nice product overall but the instruction manual is confusing and support is hard to reach.",Reddit,mixed
+"The conference had some standout sessions but too much filler content padded it out.",LinkedIn,mixed
+"Love what they are trying to do here but the current version is not ready for daily use.",Reddit,mixed
+"The commute to this office is killing me but the work itself is the most fulfilling I have had.",LinkedIn,mixed
+"Amazing customer experience today but my last two orders were a complete disaster.",Twitter/X,mixed
+"The design is beautiful but it scratches way too easily for a premium priced product.",Reddit,mixed
+"The onboarding experience is smooth but once you get past that the product feels half baked.",Reddit,mixed
+"Good investment of time overall but a few sessions at the conference were genuinely pointless.",LinkedIn,mixed
+"The trailer made this look incredible but the actual film was a massive letdown.",Reddit,mixed
+"Great for beginners but power users will hit the limitations almost immediately.",Reddit,mixed
+"The networking at this event was fantastic but the talks were way below expectations.",LinkedIn,mixed
+"I wanted to love this album but after ten listens I am still not feeling more than half of it.",Twitter/X,mixed
+"The build quality feels premium but the software bugs make it hard to fully recommend.",Reddit,mixed
+"Excellent ingredients but the recipe needs a lot of work. So much wasted potential.",Reddit,mixed
+"The onboarding team was brilliant but handed off to support that clearly had no context.",LinkedIn,mixed
+"Love the mission of this company but the product roadmap makes no sense to me.",LinkedIn,mixed
+"The free tier is genuinely useful but the jump to paid pricing is hard to justify.",Reddit,mixed
+"First visit was perfect but the follow up appointment felt rushed and impersonal.",Twitter/X,mixed
+"The initial results were promising but it stopped working as well after the first month.",Reddit,mixed
+"Really like the direction they are taking but this update specifically introduced more problems than it fixed.",Twitter/X,mixed
+"Strong cast and great production design but the script really lets the whole thing down.",Reddit,mixed
+"The hardware is reliable but the companion app is so buggy it undermines the whole product.",Reddit,mixed
+"Great for solo travel but families will struggle with the limited space and shared bathrooms.",Reddit,mixed
+"The speaker was engaging but kept going over time which pushed everything else back.",LinkedIn,mixed
+"Loved the core gameplay but the endgame content is thin and the monetization is aggressive.",Reddit,mixed
+"The product does what it promises but setup takes way longer than the listing suggests.",Reddit,mixed
+"Team morale is high and the culture is great but the pay is below market for this level.",LinkedIn,mixed
+"The aesthetics are lovely but it is not as functional as the older design was.",Twitter/X,mixed
+"Good intentions behind the policy change but the implementation has created real problems.",LinkedIn,mixed
+"Enjoyed my stay overall but the noise from the street made sleeping difficult.",Twitter/X,mixed
+"The API is well documented but rate limits are so restrictive they block real use cases.",Reddit,mixed
+"Love the simplicity of the interface but wish it had more advanced options for power users.",Reddit,mixed
